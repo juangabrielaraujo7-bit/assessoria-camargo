@@ -13,19 +13,44 @@
 @media(max-width:1000px){.section{padding:75px 5%}.operations,.about,.contact{gap:40px}.service-list{gap:22px}.service-card h3{font-size:22px}.steps{gap:25px}.site-footer nav{gap:15px}}
 @media(max-width:720px){.section{padding:64px 6%}.section-lead{display:block;margin-bottom:35px}.section-lead>p{margin-top:24px}.section h2{letter-spacing:-1.3px}.service-list,.operations,.steps,.about,.contact{grid-template-columns:1fr;gap:35px}.service-card{padding-top:24px}.service-card svg{margin-bottom:15px}.service-card p{margin-bottom:15px}.operation-board{padding:24px}.steps{margin-top:35px;gap:30px}.about-mark{min-height:260px}.about-mark svg{width:100px;height:100px}.faq summary{font-size:17px}.contact p{max-width:none}.site-footer{flex-wrap:wrap;padding:30px 6%}.site-footer nav{display:flex;flex-wrap:wrap;gap:18px}.site-footer nav>a{display:inline}.bottom{scroll-margin-top:20px}.hero .visual{width:100%}.orbit.o2{max-width:100vw;max-height:100vw}.areas{flex-wrap:wrap;justify-content:flex-start;column-gap:15px}.areas span{display:none}.header-contact{font-size:12px;padding:10px 13px}}
 
+
+/* Card Deal — adapted from ReactHive's supplied component for this static page. */
+.deal-section{position:relative;background:#101110;--tint:#ff640a;--tint-ink:#151510;--shade:#201107;--radius:24px;--form:0;scroll-margin-top:0}
+.deal-pane{position:relative;overflow:clip;isolation:isolate}
+.deal-fallback{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1250px;margin:auto;padding:75px 5%;position:relative;z-index:2}
+.deal-content{height:100%;width:100%;padding:30px;background:var(--deal-bg,#fafbf7);color:var(--deal-ink,#171a16);border-radius:var(--radius);display:flex;flex-direction:column;container-type:inline-size;scroll-margin-top:35px}
+.deal-content svg{width:38px;height:38px;color:var(--deal-icon,#e55400);flex-shrink:0;margin-bottom:27px}
+.deal-content h3{font:600 clamp(22px,6.8cqw,30px)/1.15 'Manrope',sans-serif;letter-spacing:-.8px;margin:0 0 25px}
+.deal-content p{color:var(--deal-mute,#62685d);font-size:clamp(15px,4.4cqw,18px);line-height:1.55;margin:auto 0 23px}
+.deal-content ul{list-style:none;padding:0;margin:0}.deal-content li{font-size:clamp(14px,4cqw,16px);padding:12px 0;border-top:1px solid var(--deal-rule,#171a1620);display:flex;gap:9px;line-height:1.4}
+.deal-content li:before{content:'+';color:var(--deal-icon,#d44c00);font-size:18px}
+.deal-bloom{position:absolute;inset:0;pointer-events:none;opacity:calc(.08 + var(--form)*.92);background:radial-gradient(ellipse 70% 70% at 50% 110%,#ffe2c9 0%,#ff9a50 15%,#ff640a 30%,#9c2e09 48%,transparent 78%)}
+.deal-light{position:absolute;inset:0;pointer-events:none;opacity:var(--form);background:radial-gradient(circle 34vmax at var(--gx,50%) var(--gy,50%),#ff893fdd 0%,#ff640a65 38%,transparent 70%)}
+.deal-enhanced{height:290svh}.deal-enhanced .deal-pane{position:sticky;top:0;height:100svh;overflow:hidden;perspective:1400px}
+.deal-enhanced .deal-fallback{position:absolute;width:1px;height:1px;padding:0;clip-path:inset(50%);overflow:hidden}
+.deal-origin{position:absolute;top:50%;left:50%;height:0;width:0;pointer-events:none;transform-style:preserve-3d}
+.deal-card{position:absolute;top:0;left:0;transform-style:preserve-3d;visibility:hidden;will-change:transform}
+.deal-strips,.deal-flat,.deal-layer,.deal-shade,.deal-strip-wrap{position:absolute;inset:0}
+.deal-strips,.deal-strip-wrap{transform-style:preserve-3d}
+.deal-flat{overflow:hidden;border-radius:var(--radius);visibility:hidden}
+.deal-layer .deal-content{border-radius:0}
+.deal-tinted{--deal-bg:var(--tint);--deal-ink:var(--tint-ink);--deal-mute:#342010;--deal-icon:#151510;--deal-rule:#15151040;mask-image:radial-gradient(circle at 100% 0%,#000 calc(var(--fill)*150% - 40%),transparent calc(var(--fill)*150%));-webkit-mask-image:radial-gradient(circle at 100% 0%,#000 calc(var(--fill)*150% - 40%),transparent calc(var(--fill)*150%))}
+.deal-shade{pointer-events:none;background:var(--shade);opacity:var(--sh)}
+.deal-edge-right{background:linear-gradient(270deg,var(--shade),transparent 45%);opacity:var(--edge-r)}
+.deal-edge-left{background:linear-gradient(90deg,var(--shade),transparent 45%);opacity:var(--edge-l)}
+.deal-strip{position:absolute;top:0;height:100%;transform-style:preserve-3d}
+.deal-slice{position:absolute;top:0;height:100%;overflow:hidden;border-radius:var(--radius)}
+@media(max-width:1000px){.deal-content{padding:24px}.deal-content h3{margin-bottom:18px}.deal-content svg{margin-bottom:20px}}
+@media(max-width:720px){.deal-fallback{grid-template-columns:1fr;padding:45px 6%}.deal-content{padding:26px}.deal-content h3{font-size:26px}.deal-content p{font-size:16px}.deal-content li{font-size:15px}.deal-content svg{margin-bottom:22px}}
+@media(prefers-reduced-motion:reduce){.deal-enhanced{height:auto!important}.deal-enhanced .deal-pane{position:relative;height:auto!important}.deal-enhanced .deal-fallback{position:relative;width:auto;height:auto;clip-path:none;padding:60px 6%}.deal-origin{display:none}}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Assessoria Camargo, início"><svg class="symbol" viewBox="0 0 40 44" fill="none" aria-hidden="true"><path d="M32 7H14L4 22l10 15h18" stroke="#ff640a" stroke-width="7"/><path d="M36 16H22l-4 6 4 6h14" stroke="#f8f8f5" stroke-width="5"/></svg><span><strong>camargo</strong><small>ASSESSORIA</small></span></a><nav aria-label="Navegação principal"><a href="#servicos">Nossa atuação</a><a class="navtag header-contact" href="#contato">Vamos conversar</a></nav></header>
 <main id="inicio"><section class="hero" aria-labelledby="titulo"><div class="intro"><div class="copy"><p class="eyebrow">Assessoria empresarial</p><h1 id="titulo">Sua empresa.<br><em>Em ordem.</em></h1><p class="description">Financeiro, fiscal e RH. Gestão que acompanha sua operação.</p><a href="#servicos" class="cta">Conheça nossa atuação<span class="ctamark" aria-hidden="true"></span></a></div>
 <div class="visual" role="img" aria-label="Financeiro, fiscal e RH conectados à Assessoria Camargo"><div class="orbit o2"></div><div class="orbit"></div><div class="orbit o3"></div><svg class="lines" viewBox="0 0 500 490" fill="none" aria-hidden="true"><path d="M120 110L250 240 403 226M250 240L150 390" stroke="#ff640a" stroke-opacity=".45" stroke-width="1" stroke-dasharray="4 6"/></svg><div class="core"><svg viewBox="0 0 70 70" fill="none" aria-hidden="true"><path d="M55 13H29L14 35l15 22h26" stroke="currentColor" stroke-width="9"/><path d="M57 28H39l-5 7 5 7h18" stroke="currentColor" stroke-width="7"/></svg></div><div class="service finance"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V12m7 7V5m7 14V9M2 21h20" stroke="currentColor" stroke-width="1.5"/></svg><div><strong>Financeiro</strong><small>Clareza para decidir</small></div></div><div class="service fiscal"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l4 4v14H6V3Z" stroke="currentColor" stroke-width="1.5"/><path d="M10 10h5m-5 4h5m-5 4h3" stroke="currentColor" stroke-width="1.5"/></svg><div><strong>Fiscal</strong><small>Organização dos processos</small></div></div><div class="service rh"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M3 21v-4a7 7 0 0 1 14 0v4M17 4a3 3 0 0 1 0 6m3 11v-4a7 7 0 0 0-2-5" stroke="currentColor" stroke-width="1.5"/></svg><div><strong>Recursos humanos</strong><small>Pessoas e operação</small></div></div><span class="spark" aria-hidden="true">✳</span></div></div>
 <div class="bottom"><p>Áreas de atuação</p><nav class="areas" aria-label="Áreas de atuação"><a class="area" href="#financeiro">Gestão financeira</a><span aria-hidden="true">/</span><a class="area" href="#fiscal">Gestão fiscal</a><span aria-hidden="true">/</span><a class="area" href="#rh">Gestão de RH</a></nav></div></section>
 
-<div class="light-shell"><section class="section light" id="servicos" aria-labelledby="services-title">
-<div class="section-lead"><div><p class="eyebrow">Nossa atuação</p><h2 id="services-title">O que sua operação<br>precisa ter em dia.</h2></div><p>Três frentes de gestão para acompanhar a rotina da empresa.</p></div>
-<div class="service-list">
-<article class="service-card" id="financeiro"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M5 33V21m14 12V7m14 26V15M3 36h34" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão financeira</h3><p>Uma visão organizada do dinheiro que entra, sai e mantém a empresa funcionando.</p><ul><li>Rotinas financeiras</li><li>Informações para análise</li><li>Acompanhamento da operação</li></ul></article>
-<article class="service-card" id="fiscal"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 4h17l7 7v25H9V4Z M25 4v9h8M15 20h12M15 26h12" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão fiscal</h3><p>Informações e rotinas fiscais organizadas para fazer parte da gestão.</p><ul><li>Organização de documentos</li><li>Rotinas e prazos fiscais</li><li>Acompanhamento das demandas</li></ul></article>
-<article class="service-card" id="rh"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="16" cy="11" r="6" stroke="currentColor" stroke-width="2"/><path d="M4 36v-6a12 12 0 0 1 24 0v6M29 5a6 6 0 0 1 0 12m7 19v-6a12 12 0 0 0-6-10" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão de RH</h3><p>Atenção aos processos que conectam a empresa às pessoas da equipe.</p><ul><li>Rotinas de recursos humanos</li><li>Organização de informações</li><li>Apoio aos processos da equipe</li></ul></article>
-</div></section></div>
+<section class="deal-section" id="servicos" aria-label="Serviços da Assessoria Camargo"><div class="deal-pane"><div class="deal-bloom" aria-hidden="true"></div><div class="deal-light" aria-hidden="true"></div><div class="deal-origin" aria-hidden="true"></div><div class="deal-fallback"><article class="deal-content" id="financeiro"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M5 33V21m14 12V7m14 26V15M3 36h34" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão financeira</h3><p>Uma visão organizada do dinheiro que entra, sai e mantém a empresa funcionando.</p><ul><li>Rotinas financeiras</li><li>Informações para análise</li><li>Acompanhamento da operação</li></ul></article><article class="deal-content" id="fiscal"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 4h17l7 7v25H9V4Z M25 4v9h8M15 20h12M15 26h12" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão fiscal</h3><p>Informações e rotinas fiscais organizadas para fazer parte da gestão.</p><ul><li>Organização de documentos</li><li>Rotinas e prazos fiscais</li><li>Acompanhamento das demandas</li></ul></article><article class="deal-content" id="rh"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="16" cy="11" r="6" stroke="currentColor" stroke-width="2"/><path d="M4 36v-6a12 12 0 0 1 24 0v6M29 5a6 6 0 0 1 0 12m7 19v-6a12 12 0 0 0-6-10" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão de RH</h3><p>Atenção aos processos que conectam a empresa às pessoas da equipe.</p><ul><li>Rotinas de recursos humanos</li><li>Organização de informações</li><li>Apoio aos processos da equipe</li></ul></article></div></div></section>
 <section class="section operations" aria-labelledby="operations-title">
 <div><p class="eyebrow">Gestão no dia a dia</p><h2 id="operations-title">Menos pontas soltas<br>na sua operação.</h2><p>Quando as informações estão dispersas, acompanhar a empresa fica mais difícil. O trabalho começa por dar lugar a cada processo.</p><a class="text-link" href="#como-funciona">Entenda como funciona</a></div>
 <div class="operation-board"><div class="board-heading">UMA ROTINA MAIS ORGANIZADA</div><div class="board-row"><span class="board-icon" aria-hidden="true">≡</span><div><h3>Informações no lugar</h3><p>Documentos e dados com uma organização definida.</p></div></div><div class="board-row"><span class="board-icon" aria-hidden="true">◷</span><div><h3>Rotinas bem definidas</h3><p>Clareza sobre tarefas, prazos e responsáveis.</p></div></div><div class="board-row"><span class="board-icon" aria-hidden="true">◎</span><div><h3>Visão da operação</h3><p>Mais contexto para acompanhar o negócio.</p></div></div></div>
@@ -39,4 +64,96 @@
 const form=document.getElementById('contact-form');
 form.addEventListener('submit',event=>{event.preventDefault();const company=form.elements.empresa.value.trim();const need=form.elements.necessidade.value.trim();if(!company||!need){form.reportValidity();return;}const message='Olá! Sou da empresa '+company+'.\n\nPreciso de apoio em: '+form.elements.area.value+'.\n\nNossa necessidade: '+need;document.getElementById('message-text').textContent=message;document.getElementById('message-result').hidden=false;document.getElementById('copy-status').textContent='';document.getElementById('copy-message').focus();});
 document.getElementById('copy-message').addEventListener('click',async()=>{const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(document.getElementById('message-text').textContent);status.textContent='Mensagem copiada. Você já pode compartilhar.';}catch{status.textContent='Selecione o texto acima para copiar a mensagem.';}});
+</script><script>
+/* Flight, curl, tint and pointer light adapted from the supplied ReactHive CardDeal. */
+(()=>{
+ const sec=document.querySelector('.deal-section'),pane=sec.querySelector('.deal-pane'),origin=sec.querySelector('.deal-origin');
+ const originals=[...sec.querySelectorAll('.deal-content')];
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(reduced.matches||!window.IntersectionObserver||!window.ResizeObserver)return;
+ const SEG=24,HALF=12,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),smooth=t=>t*t*(3-2*t);
+ const face=(source)=>{
+  const frag=document.createDocumentFragment();
+  ['deal-layer','deal-layer deal-tinted'].forEach(cls=>{const layer=document.createElement('div');layer.className=cls;const copy=source.cloneNode(true);copy.removeAttribute('id');layer.append(copy);frag.append(layer)});
+  ['deal-shade','deal-shade deal-edge-right','deal-shade deal-edge-left'].forEach(cls=>{const shade=document.createElement('span');shade.className=cls;frag.append(shade)});
+  return frag;
+ };
+ const strip=(source,side,k)=>{
+  const a=side>0?.5+k/SEG:.5-(k+1)/SEG,b=1-a-1/SEG;
+  const el=document.createElement('div');el.className='deal-strip';
+  el.style.width=k===0?(100/SEG)+'%':'100%';
+  el.style[side>0?'left':'right']=k===0?'50%':'100%';
+  el.style.transformOrigin=side>0?'0 50%':'100% 50%';
+  el.style.transform=side>0?'rotateY(calc(var(--r) * '+(k===0?.5:1)+'deg))':'rotateY(calc(var(--l) * '+(k===0?-.5:-1)+'deg))';
+  const slice=document.createElement('div');slice.className='deal-slice';
+  slice.style.left=(-a*SEG*100)+'%';slice.style.width=(SEG*100)+'%';
+  slice.style.clipPath='inset(0 calc('+(b*100).toFixed(3)+'% - 1px) 0 calc('+(a*100).toFixed(3)+'% - 1px))';
+  slice.append(face(source));el.append(slice);
+  if(k+1<HALF){const wrap=document.createElement('div');wrap.className='deal-strip-wrap';wrap.append(strip(source,side,k+1));el.append(wrap)}
+  return el;
+ };
+ const els=originals.map(source=>{
+  const el=document.createElement('div');el.className='deal-card';
+  const bent=document.createElement('div');bent.className='deal-strips';bent.append(strip(source,1,0),strip(source,-1,0));
+  const flat=document.createElement('div');flat.className='deal-flat';flat.append(face(source));
+  el.append(bent,flat);origin.append(el);return el;
+ });
+ let W=0,H=0,size={w:0,h:0},grid=[],sides=[],overflow=0,P=-1,raf=0,running=false,visible=false,then=0;
+ const glow={x:0,y:0,tx:0,ty:0};
+ function layout(){
+  W=pane.clientWidth;H=window.innerHeight;
+  const phone=W<760,cols=phone?1:3,n=els.length,gap=phone?18:22;
+  const availW=Math.min(W*.88,1250),availH=H*.82,rows=Math.ceil(n/cols);
+  const w=phone?Math.min(availW,450):(availW-gap*(cols-1))/cols;
+  size={w,h:Math.max(560,w*1.48)};
+  const totalW=cols*w+(cols-1)*gap,totalH=rows*size.h+(rows-1)*gap;
+  overflow=Math.max(0,totalH-availH);
+  const top=H*.09+Math.max(0,(availH-totalH)/2)-H/2;
+  sides=els.map((_,i)=>cols===1?(i%2?1:-1):(i%cols<cols/2?-1:1));
+  grid=els.map((_,i)=>({x:-totalW/2+(i%cols)*(w+gap)+w/2,y:top+Math.floor(i/cols)*(size.h+gap)+size.h/2}));
+  els.forEach(el=>{el.style.width=w+'px';el.style.height=size.h+'px';el.style.margin=(-size.h/2)+'px 0 0 '+(-w/2)+'px'});
+  pane.style.perspective=Math.max(900,W*1.1)+'px';
+  sec.style.height=(H*2.8+overflow*1.6)+'px';
+  glow.ty=0;
+ }
+ function frame(now){
+  const dt=Math.min(.05,(now-then)/1000);then=now;
+  const rect=sec.getBoundingClientRect();
+  // Start the deal as the section enters: no empty introductory screen.
+  const target=clamp((H*.5-rect.top)/Math.max(1,rect.height-H+H*.5));
+  P=P<0?target:P+(target-P)*(1-Math.exp(-dt*7));
+  const n=els.length,START=0,FLIGHT=.76/(1+(n-1)*.32),STEP=FLIGHT*.32;
+  const pan=overflow*smooth(clamp((P-FLIGHT*.8)/(.95-FLIGHT*.8)));
+  let landed=0;
+  els.forEach((el,i)=>{
+   const g={x:grid[i].x,y:grid[i].y-pan},s=sides[i],run=(P-START-i*STEP)/FLIGHT,t=clamp(run);
+   const e=1-(1-t)**1.45,u=1-e;
+   const from={x:g.x+s*W*.2,y:H/2+size.h*.75+H*.08},via={x:g.x+s*W*.03,y:g.y+H*.3};
+   const x=u*u*from.x+2*u*e*via.x+e*e*g.x,y=u*u*from.y+2*u*e*via.y+e*e*g.y,z=Math.sin(Math.PI*t)*140;
+   const v=(1-t)**1.5,rx=28*v,ry=-s*62*v**1.3,rz=-s*58*v**1.2;
+   el.style.transform='translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,'+z.toFixed(1)+'px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) rotateZ('+rz.toFixed(2)+'deg)';
+   el.style.visibility=t<=0?'hidden':'visible';
+   const bend=100*(1-t)**1.2,inner=bend/HALF,outer=bend*.08/HALF,flat=bend<.25;
+   el.children[0].style.visibility=flat?'hidden':'visible';el.children[1].style.visibility=flat?'visible':'hidden';
+   el.style.setProperty('--r',(s<0?inner:outer).toFixed(3));el.style.setProperty('--l',(s<0?outer:inner).toFixed(3));
+   const normal=Math.cos(ry*Math.PI/180)*Math.cos(rx*Math.PI/180);
+   el.style.setProperty('--sh',(.35*(1-normal*normal)).toFixed(3));
+   const edge=Math.min(.32,bend/320).toFixed(3);el.style.setProperty('--edge-r',s<0?edge:'0');el.style.setProperty('--edge-l',s<0?'0':edge);
+   el.style.setProperty('--fill',(smooth(clamp(t/.55))*(1-smooth(clamp((run-.95)/.4)))).toFixed(3));
+   landed+=smooth(clamp((t-.6)/.4))/n;
+  });
+  pane.style.setProperty('--form',landed.toFixed(3));
+  const k=1-Math.exp(-dt*6);glow.x+=(glow.tx-glow.x)*k;glow.y+=(glow.ty-glow.y)*k;
+  pane.style.setProperty('--gx',(W/2+glow.x).toFixed(1)+'px');pane.style.setProperty('--gy',(H/2+glow.y).toFixed(1)+'px');
+  if(visible&&(Math.abs(target-P)>1e-4||Math.abs(glow.tx-glow.x)+Math.abs(glow.ty-glow.y)>.5))raf=requestAnimationFrame(frame);else running=false;
+ }
+ function wake(){if(running||!visible)return;running=true;then=performance.now();raf=requestAnimationFrame(frame)}
+ sec.classList.add('deal-enhanced');layout();
+ new IntersectionObserver(([e])=>{visible=e.isIntersecting;wake()},{rootMargin:'100px'}).observe(sec);
+ addEventListener('scroll',wake,{passive:true});new ResizeObserver(()=>{layout();wake()}).observe(pane);
+ pane.addEventListener('pointermove',e=>{const b=pane.getBoundingClientRect();glow.tx=e.clientX-b.left-b.width/2;glow.ty=e.clientY-b.top-b.height/2;wake()});
+ pane.addEventListener('pointerleave',()=>{glow.tx=0;glow.ty=0;wake()});
+ document.querySelectorAll('a[href="#financeiro"],a[href="#fiscal"],a[href="#rh"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=originals.findIndex(c=>c.id===a.hash.slice(1));const max=sec.offsetHeight-H+H*.5;const progress=W<760?[.38,.66,.95][i]:.9;scrollTo({top:scrollY+sec.getBoundingClientRect().top+progress*max-H*.5,behavior:'smooth'})}));
+ reduced.addEventListener('change',()=>{if(reduced.matches){cancelAnimationFrame(raf);running=false;sec.classList.remove('deal-enhanced')}else{sec.classList.add('deal-enhanced');layout();wake()}});
+})();
 </script></body></html>
