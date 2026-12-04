@@ -128,6 +128,57 @@ h1 em{background:var(--champagne);background-clip:text;-webkit-background-clip:t
 @media(max-width:720px){.hero{padding:45px 6% 35px}.intro{gap:35px;min-height:0}.photo-composition{height:430px;width:100%;margin:0;min-width:0;transform:none}.hero-photo{inset:0 0 70px 14px;border-radius:70px 10px 10px 10px}.hero-inset{height:165px;width:54%;bottom:0;left:-6px;border-width:5px}.brand-seal{right:-10px;top:15px;transform:scale(.74);transform-origin:top right}.photo-caption{left:57%;bottom:10px;right:0;font-size:12px}.photo-caption span{font-size:8px;letter-spacing:1px}.bottom{margin-top:35px}.services-intro{padding:50px 6% 10px;display:block}.services-intro h2{letter-spacing:-1px}.services-intro>p{margin-top:23px;font-size:15px}.operation-photo{height:230px}.about-mark.brand-photograph{height:340px}.about{gap:35px}.process:before{opacity:.1;right:-150px}.brand-photograph figcaption{padding-left:22px}}
 @media(prefers-reduced-motion:reduce){.photo-composition{animation:none}}
 
+
+/* Fast services entrance, with no sticky scroll distance. */
+.deal-section{scroll-margin-top:25px}.deal-pane{overflow:visible}.deal-origin,.deal-light{display:none}
+.deal-fallback{max-width:1440px;gap:22px;padding:38px 6% 72px}
+.deal-content{min-height:335px;box-shadow:0 12px 35px #0000000D;border:1px solid #D9B77E25}
+.deal-ready{opacity:0;transform:translateY(25px) rotateX(5deg);transition:opacity .42s ease var(--card-delay),transform .48s cubic-bezier(.2,.7,.3,1) var(--card-delay)}
+.deal-visible{opacity:1;transform:none}
+.finance-copy{min-width:0}.finance-copy>p:not(.eyebrow){max-width:440px}
+.finance-benefits{list-style:none;margin:0 0 32px;padding:0;color:#CCD6E2}
+.finance-benefits li{font-size:15px;line-height:1.6;margin:12px 0;display:flex;align-items:center;gap:12px}
+.finance-benefits li:before{content:'';width:5px;height:5px;border:1px solid #D9B77E;border-radius:50%;flex-shrink:0}
+.operations{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:65px}
+.ac-dashboard{position:relative;isolation:isolate;min-width:0;color:#F4EBDD;padding:24px;border:1px solid #D9B77E55;border-radius:24px;font-family:'DM Sans',sans-serif;font-variant-numeric:tabular-nums;background:linear-gradient(145deg,#F4EBDD12,transparent 48%,#D9B77E0A),#0C2A4BE8;backdrop-filter:blur(16px);box-shadow:inset 1px 1px 1px #F4EBDD40,inset -1px -1px 1px #0003,0 24px 65px #0003}
+.ac-dashboard:before{content:'';position:absolute;inset:-15px;z-index:-1;border-radius:35px;background:radial-gradient(ellipse at 85% 10%,#D9B77E16,transparent 63%);pointer-events:none}
+.ac-dash-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}
+.ac-dash-kicker{font-size:9px;letter-spacing:1.7px;color:#D9B77E}
+.ac-dash-head h3{font:600 24px/1.2 'Manrope',sans-serif;letter-spacing:-.8px;margin:7px 0 0}
+.ac-period{display:flex;gap:2px;padding:3px;border:1px solid #F4EBDD26;border-radius:30px;background:#031B4238;flex-shrink:0}
+.ac-period button{background:transparent;color:#D5DDE6;border:0;border-radius:25px;font-size:11px;padding:10px;cursor:pointer;transition:background .18s,color .18s}
+.ac-period button[aria-pressed=true]{background:#E7CCA0;color:#031B42}
+.ac-period button:hover{background:#F4EBDD20}.ac-period button[aria-pressed=true]:hover{background:#F0D8AE}
+.ac-overview{display:grid;grid-template-columns:1.1fr 1fr;gap:10px;margin-bottom:12px}
+.ac-balance,.ac-stat,.ac-chart-card{border:1px solid #E8CE9F38;border-radius:16px;background:linear-gradient(145deg,#F4EBDD0D,transparent 70%),#031B4226;box-shadow:inset 0 1px 1px #F4EBDD25,0 5px 15px #0000000A}
+.ac-balance{padding:18px 16px;display:flex;flex-direction:column;overflow:hidden}
+.ac-metric-label{font-size:12px;color:#E0E6ED;display:flex;align-items:center;justify-content:space-between;gap:5px}
+.ac-currency{font-size:9px;padding:4px;border-radius:4px;background:#F4EBDD16;color:#CCD6E2}
+.ac-balance>strong{font:600 clamp(27px,2.6vw,39px)/1.1 'Manrope',sans-serif;letter-spacing:-1.5px;margin:17px 0 10px;white-space:nowrap}
+.ac-metric-note{display:block;font-size:11px;color:#B8C6D7;line-height:1.5}
+.ac-mini-trend{height:43px;margin-top:auto;padding-top:14px;color:#D9B77E}.ac-mini-trend svg{width:100%;height:100%;overflow:visible}
+.ac-summary{display:grid;gap:10px}.ac-stat{padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.ac-stat strong{font:600 23px/1.15 'Manrope',sans-serif;letter-spacing:-.7px}
+.ac-positive{border-color:#D9B77E70;background:linear-gradient(135deg,#D9B77E1F,#D9B77E07)}.ac-positive strong{color:#E8CE9F}
+.ac-chart-card{padding:18px 16px 12px}.ac-chart-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ac-chart-heading h4{font:500 14px 'Manrope',sans-serif;margin:0;letter-spacing:-.2px}
+.ac-legend{display:flex;gap:10px}.ac-legend span{font-size:10px;color:#CCD6E2;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.ac-legend i{width:7px;height:7px;background:#D9B77E;border-radius:2px}.ac-legend span+span i{background:#A9BBCF}
+.ac-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;height:167px;margin-top:18px;padding-top:4px;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#F4EBDD0E calc(25% - 1px),#F4EBDD0E 25%);border-bottom:1px solid #F4EBDD20}
+.ac-column{position:relative;border:0;background:transparent;color:#BAC6D5;padding:0;display:flex;flex-direction:column;min-width:0;cursor:pointer;border-radius:5px;outline-offset:4px!important}
+.ac-column:hover,.ac-column[aria-pressed=true]{background:#F4EBDD09}.ac-column[aria-pressed=true]{box-shadow:0 0 0 1px #D9B77E66}
+.ac-bar-pair{display:flex;gap:3px;align-items:flex-end;justify-content:center;flex:1;min-height:0;padding:0 3px}
+.ac-bar{width:35%;max-width:22px;border-radius:4px 4px 0 0;transform-origin:bottom;transition:height .35s cubic-bezier(.2,.8,.2,1);background:linear-gradient(90deg,#B98D50,#E8CE9F);box-shadow:inset 0 1px 0 #FFF4}
+.ac-bar.ac-expense{background:linear-gradient(90deg,#7791AC,#BECCDB)}
+.ac-axis{font-size:9px;text-align:center;display:block;padding:9px 0 6px;white-space:nowrap}
+.ac-chart-readout{font-size:11px!important;line-height:1.5!important;min-height:33px;margin:12px 0 0!important;max-width:none!important;color:#CCD6E2!important}
+.ac-dash-foot{display:flex;justify-content:space-between;gap:15px;margin-top:16px;font-size:9px;line-height:1.5;color:#ABBED2}.ac-dash-foot span:last-child{color:#D9B77E;text-align:right}
+@media(max-width:1100px){.operations{gap:35px;grid-template-columns:1fr 1.1fr}.ac-dashboard{padding:18px}.ac-dash-head{align-items:start}.ac-dash-head h3{font-size:20px}.ac-period button{font-size:10px;padding:9px 7px}.ac-balance{padding:15px 12px}.ac-stat{padding:12px}.ac-balance>strong{font-size:27px}.ac-stat strong{font-size:20px}}
+@media(max-width:800px){.operations{grid-template-columns:1fr;gap:35px}.ac-dashboard{width:100%;max-width:600px;margin:auto}.finance-copy>p:not(.eyebrow){max-width:560px}.deal-fallback{gap:15px}.ac-balance>strong{font-size:36px}}
+@media(max-width:720px){.deal-fallback{padding:25px 6% 45px;max-width:450px;gap:16px}.deal-content{min-height:0}.deal-ready{transform:translateY(18px)}.deal-visible{transform:none}.finance-benefits{margin-bottom:27px}.ac-dashboard{border-radius:20px;padding:17px}.ac-dash-head h3{font-size:21px}.ac-period button{padding:10px 8px}.ac-dash-head{gap:8px}.ac-overview{gap:8px}.ac-balance>strong{font-size:28px;letter-spacing:-1px}.ac-stat strong{font-size:22px}.ac-stat{padding:12px}.ac-metric-label{font-size:11px}.ac-metric-note{font-size:10px}.ac-dash-kicker{font-size:8px}.ac-chart-card{padding:16px 12px 10px}.ac-chart-heading h4{font-size:13px}.ac-chart{gap:4px}.ac-legend{gap:8px}.ac-legend span{font-size:9px}.ac-chart-readout{font-size:10px!important}.ac-dash-foot{font-size:8px;gap:10px}}
+@media(max-width:360px){.ac-dash-head{flex-direction:column}.ac-balance>strong{font-size:25px}.ac-stat strong{font-size:19px}.ac-currency{display:none}.ac-dash-foot span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){.deal-ready{opacity:1;transform:none;transition:none}.ac-bar{transition:none}}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Alves & Cardoso Assessoria Financeira, início"><img class="brand-logo" src="assets/logo-alves-cardoso.png" alt="Alves & Cardoso — Assessoria Financeira" width="2172" height="724"></a><nav aria-label="Navegação principal"><a href="#servicos">Nossa atuação</a><a class="navtag header-contact" href="#contato">Vamos conversar</a></nav></header>
 <main id="inicio"><section class="hero" aria-labelledby="titulo"><div class="intro"><div class="copy"><p class="eyebrow">Assessoria empresarial</p><h1 id="titulo">Sua empresa.<br><em>Em ordem.</em></h1><p class="description">Financeiro, fiscal e RH. Gestão que acompanha sua operação.</p><a href="#servicos" class="cta">Conheça nossa atuação<span class="ctamark" aria-hidden="true"></span></a></div>
@@ -142,8 +193,12 @@ h1 em{background:var(--champagne);background-clip:text;-webkit-background-clip:t
 <div class="services-intro"><div><p class="eyebrow">Nossa atuação</p><h2>Gestão que conecta<br>cada parte da empresa.</h2></div><p>Financeiro, fiscal e pessoas.<br>Um olhar integrado para a sua operação.</p></div>
 <section class="deal-section" id="servicos" aria-label="Serviços da Alves & Cardoso Assessoria Financeira"><div class="deal-pane"><div class="deal-bloom" aria-hidden="true"></div><div class="deal-light" aria-hidden="true"></div><div class="deal-origin" aria-hidden="true"></div><div class="deal-fallback"><article class="deal-content" id="financeiro"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M5 33V21m14 12V7m14 26V15M3 36h34" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão financeira</h3><p>Uma visão organizada do dinheiro que entra, sai e mantém a empresa funcionando.</p><ul><li>Rotinas financeiras</li><li>Informações para análise</li><li>Acompanhamento da operação</li></ul></article><article class="deal-content" id="fiscal"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 4h17l7 7v25H9V4Z M25 4v9h8M15 20h12M15 26h12" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão fiscal</h3><p>Informações e rotinas fiscais organizadas para fazer parte da gestão.</p><ul><li>Organização de documentos</li><li>Rotinas e prazos fiscais</li><li>Acompanhamento das demandas</li></ul></article><article class="deal-content" id="rh"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="16" cy="11" r="6" stroke="currentColor" stroke-width="2"/><path d="M4 36v-6a12 12 0 0 1 24 0v6M29 5a6 6 0 0 1 0 12m7 19v-6a12 12 0 0 0-6-10" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão de RH</h3><p>Atenção aos processos que conectam a empresa às pessoas da equipe.</p><ul><li>Rotinas de recursos humanos</li><li>Organização de informações</li><li>Apoio aos processos da equipe</li></ul></article></div></div></section>
 <section class="section operations" aria-labelledby="operations-title">
-<div><p class="eyebrow">Gestão no dia a dia</p><h2 id="operations-title">Menos pontas soltas<br>na sua operação.</h2><p>Quando as informações estão dispersas, acompanhar a empresa fica mais difícil. O trabalho começa por dar lugar a cada processo.</p><a class="text-link" href="#como-funciona">Entenda como funciona</a></div>
-<div class="operation-board"><figure class="operation-photo"><img src="assets/analise.jpg" width="1448" height="1086" alt="Análise de indicadores financeiros em um notebook" loading="lazy" decoding="async"></figure><div class="board-heading">UMA ROTINA MAIS ORGANIZADA</div><div class="board-row"><span class="board-icon" aria-hidden="true">≡</span><div><h3>Informações no lugar</h3><p>Documentos e dados com uma organização definida.</p></div></div><div class="board-row"><span class="board-icon" aria-hidden="true">◷</span><div><h3>Rotinas bem definidas</h3><p>Clareza sobre tarefas, prazos e responsáveis.</p></div></div><div class="board-row"><span class="board-icon" aria-hidden="true">◎</span><div><h3>Visão da operação</h3><p>Mais contexto para acompanhar o negócio.</p></div></div></div>
+<div class="finance-copy"><p class="eyebrow">Clareza para decidir</p><h2 id="operations-title">Seu financeiro claro.<br>Suas decisões<br>mais seguras.</h2><p>Entenda o que entra, o que sai e o que fica. Com as informações organizadas, você ganha contexto para planejar os próximos passos da empresa.</p><ul class="finance-benefits"><li>Acompanhe as movimentações do caixa.</li><li>Identifique o que precisa de atenção.</li><li>Planeje com uma visão do todo.</li></ul><a class="text-link" href="#contato">Vamos organizar seu financeiro</a></div>
+<div class="ac-dashboard" aria-label="Exemplo interativo de visão financeira">
+<div class="ac-dash-head"><div><span class="ac-dash-kicker">ALVES & CARDOSO</span><h3>Visão financeira</h3></div><div class="ac-period" role="group" aria-label="Período do exemplo financeiro"><button type="button" data-days="7" aria-pressed="false">7 dias</button><button type="button" data-days="30" aria-pressed="true">30 dias</button><button type="button" data-days="90" aria-pressed="false">90 dias</button></div></div>
+<div class="ac-overview"><article class="ac-balance"><span class="ac-metric-label">Entradas no período <span class="ac-currency">BRL</span></span><strong id="ac-revenue">R$ 47.200</strong><span class="ac-metric-note">Recebimentos organizados em uma visão.</span><div class="ac-mini-trend" aria-hidden="true"><svg viewBox="0 0 250 48" preserveAspectRatio="none"><path d="M0 43C20 43 20 27 40 29S65 43 80 27 110 30 125 20 150 32 167 15 198 23 213 9 235 14 250 2" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></article><div class="ac-summary"><article class="ac-stat"><span class="ac-metric-label">Saídas</span><strong id="ac-costs">R$ 34.370</strong><span class="ac-metric-note">Pagamentos no período</span></article><article class="ac-stat ac-positive"><span class="ac-metric-label">Saldo do período</span><strong id="ac-net">R$ 12.830</strong><span class="ac-metric-note" id="ac-margin">27,2% das entradas</span></article></div></div>
+<div class="ac-chart-card"><div class="ac-chart-heading"><h4>Movimento do caixa</h4><div class="ac-legend"><span><i></i>Entradas</span><span><i></i>Saídas</span></div></div><div class="ac-chart" id="ac-chart" aria-label="Comparação de entradas e saídas por data"></div><p class="ac-chart-readout" id="ac-readout" aria-live="polite">Selecione uma coluna para ver os valores.</p></div>
+<div class="ac-dash-foot"><span>Exemplo ilustrativo · dados simulados</span><span>Uma visão. Mais controle.</span></div></div>
 </section>
 <section class="section process" id="como-funciona" aria-labelledby="process-title"><p class="eyebrow">Como funciona</p><h2 id="process-title">Primeiro, entender.<br>Depois, organizar.</h2><div class="steps"><article class="step"><h3>Conhecer a empresa</h3><p>Entender a rotina, as dificuldades e o que precisa de atenção.</p></article><article class="step"><h3>Definir o trabalho</h3><p>Alinhar as áreas de atuação, o escopo e as prioridades.</p></article><article class="step"><h3>Acompanhar a rotina</h3><p>Organizar os processos definidos e acompanhar as demandas.</p></article></div></section>
 <div class="light-shell"><section class="section light about" id="sobre" aria-labelledby="about-title"><figure class="about-mark brand-photograph"><img src="assets/identidade.jpg" width="1448" height="1086" alt="Papelaria Alves & Cardoso em azul-marinho, off-white e dourado, com a marca aplicada em cartões e pasta" loading="lazy" decoding="async"><figcaption>ALVES & CARDOSO<span>Assessoria Financeira</span></figcaption></figure><div><p class="eyebrow">Alves & Cardoso Assessoria Financeira</p><h2 id="about-title">Um olhar para<br>a sua empresa.</h2><p>A Alves & Cardoso reúne assessoria financeira, fiscal e de RH. O ponto de partida é conhecer a operação e definir onde o apoio à gestão faz sentido.</p><p>O escopo é construído a partir das necessidades de cada empresa.</p></div></section></div>
@@ -155,95 +210,42 @@ const form=document.getElementById('contact-form');
 form.addEventListener('submit',event=>{event.preventDefault();const company=form.elements.empresa.value.trim();const need=form.elements.necessidade.value.trim();if(!company||!need){form.reportValidity();return;}const message='Olá! Sou da empresa '+company+'.\n\nPreciso de apoio em: '+form.elements.area.value+'.\n\nNossa necessidade: '+need;document.getElementById('message-text').textContent=message;document.getElementById('message-result').hidden=false;document.getElementById('copy-status').textContent='';document.getElementById('copy-message').focus();});
 document.getElementById('copy-message').addEventListener('click',async()=>{const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText(document.getElementById('message-text').textContent);status.textContent='Mensagem copiada. Você já pode compartilhar.';}catch{status.textContent='Selecione o texto acima para copiar a mensagem.';}});
 </script><script>
-/* Flight, curl, tint and pointer light adapted from the supplied ReactHive CardDeal. */
+/* Compact one-time card reveal. Normal document flow, no scroll lock. */
 (()=>{
- const sec=document.querySelector('.deal-section'),pane=sec.querySelector('.deal-pane'),origin=sec.querySelector('.deal-origin');
- const originals=[...sec.querySelectorAll('.deal-content')];
- const reduced=matchMedia('(prefers-reduced-motion: reduce)');
- if(reduced.matches||!window.IntersectionObserver||!window.ResizeObserver)return;
- const SEG=24,HALF=12,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),smooth=t=>t*t*(3-2*t);
- const face=(source)=>{
-  const frag=document.createDocumentFragment();
-  ['deal-layer','deal-layer deal-tinted'].forEach(cls=>{const layer=document.createElement('div');layer.className=cls;const copy=source.cloneNode(true);copy.removeAttribute('id');layer.append(copy);frag.append(layer)});
-  ['deal-shade','deal-shade deal-edge-right','deal-shade deal-edge-left'].forEach(cls=>{const shade=document.createElement('span');shade.className=cls;frag.append(shade)});
-  return frag;
+ const cards=[...document.querySelectorAll('.deal-fallback > .deal-content')];
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!window.IntersectionObserver)return;
+ cards.forEach((card,i)=>{card.classList.add('deal-ready');card.style.setProperty('--card-delay',(i*65)+'ms')});
+ const reveal=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('deal-visible');reveal.unobserve(entry.target)}})},{threshold:.06,rootMargin:'0px 0px 35px 0px'});
+ cards.forEach(card=>reveal.observe(card));
+})();
+</script><script>
+/* Financial sample adapted from AutomateFlows Glassy Dashboard. */
+(()=>{
+ const root=document.querySelector('.ac-dashboard');if(!root)return;
+ const sets={
+  7:{labels:['Ter','Qua','Qui','Sex','Sáb','Dom','Seg'],revenues:[1200,1500,1350,1900,1590,1720,2340],costs:[800,920,720,850,1040,1010,840]},
+  30:{labels:['Dia 1','Dia 5','Dia 10','Dia 15','Dia 20','Dia 25','Dia 30'],revenues:[5500,6400,5200,7600,6800,7100,8600],costs:[4300,4850,4520,4200,5850,5150,5500]},
+  90:{labels:['Sem 1','Sem 3','Sem 5','Sem 7','Sem 9','Sem 11','Sem 13'],revenues:[13700,16200,15400,16800,18600,20400,25000],costs:[10200,11200,12100,11160,13400,13100,14900]}
  };
- const strip=(source,side,k)=>{
-  const a=side>0?.5+k/SEG:.5-(k+1)/SEG,b=1-a-1/SEG;
-  const el=document.createElement('div');el.className='deal-strip';
-  el.style.width=k===0?(100/SEG)+'%':'100%';
-  el.style[side>0?'left':'right']=k===0?'50%':'100%';
-  el.style.transformOrigin=side>0?'0 50%':'100% 50%';
-  el.style.transform=side>0?'rotateY(calc(var(--r) * '+(k===0?.5:1)+'deg))':'rotateY(calc(var(--l) * '+(k===0?-.5:-1)+'deg))';
-  const slice=document.createElement('div');slice.className='deal-slice';
-  slice.style.left=(-a*SEG*100)+'%';slice.style.width=(SEG*100)+'%';
-  slice.style.clipPath='inset(0 calc('+(b*100).toFixed(3)+'% - 1px) 0 calc('+(a*100).toFixed(3)+'% - 1px))';
-  slice.append(face(source));el.append(slice);
-  if(k+1<HALF){const wrap=document.createElement('div');wrap.className='deal-strip-wrap';wrap.append(strip(source,side,k+1));el.append(wrap)}
-  return el;
- };
- const els=originals.map(source=>{
-  const el=document.createElement('div');el.className='deal-card';
-  const bent=document.createElement('div');bent.className='deal-strips';bent.append(strip(source,1,0),strip(source,-1,0));
-  const flat=document.createElement('div');flat.className='deal-flat';flat.append(face(source));
-  el.append(bent,flat);origin.append(el);return el;
- });
- let W=0,H=0,size={w:0,h:0},grid=[],sides=[],overflow=0,P=-1,raf=0,running=false,visible=false,then=0;
- const glow={x:0,y:0,tx:0,ty:0};
- function layout(){
-  W=pane.clientWidth;H=window.innerHeight;
-  const phone=W<760,cols=phone?1:3,n=els.length,gap=phone?18:22;
-  const availW=Math.min(W*.86,1040),availH=H*.82,rows=Math.ceil(n/cols);
-  const w=phone?Math.min(availW,360):(availW-gap*(cols-1))/cols;
-  size={w,h:440};
-  const totalW=cols*w+(cols-1)*gap,totalH=rows*size.h+(rows-1)*gap;
-  overflow=Math.max(0,totalH-availH);
-  const top=H*.09+Math.max(0,(availH-totalH)/2)-H/2;
-  sides=els.map((_,i)=>cols===1?(i%2?1:-1):(i%cols<cols/2?-1:1));
-  grid=els.map((_,i)=>({x:-totalW/2+(i%cols)*(w+gap)+w/2,y:top+Math.floor(i/cols)*(size.h+gap)+size.h/2}));
-  els.forEach(el=>{el.style.width=w+'px';el.style.height=size.h+'px';el.style.margin=(-size.h/2)+'px 0 0 '+(-w/2)+'px'});
-  pane.style.perspective=Math.max(900,W*1.1)+'px';
-  sec.style.height=(H*2.35+overflow*1.4)+'px';
-  glow.ty=0;
- }
- function frame(now){
-  const dt=Math.min(.05,(now-then)/1000);then=now;
-  const rect=sec.getBoundingClientRect();
-  // Start the deal as the section enters: no empty introductory screen.
-  const target=clamp((H*.5-rect.top)/Math.max(1,rect.height-H+H*.5));
-  P=P<0?target:P+(target-P)*(1-Math.exp(-dt*7));
-  const n=els.length,START=0,FLIGHT=.76/(1+(n-1)*.32),STEP=FLIGHT*.32;
-  const pan=overflow*smooth(clamp((P-FLIGHT*.8)/(.95-FLIGHT*.8)));
-  let landed=0;
-  els.forEach((el,i)=>{
-   const g={x:grid[i].x,y:grid[i].y-pan},s=sides[i],run=(P-START-i*STEP)/FLIGHT,t=clamp(run);
-   const e=1-(1-t)**1.45,u=1-e;
-   const from={x:g.x+s*W*.2,y:H/2+size.h*.75+H*.08},via={x:g.x+s*W*.03,y:g.y+H*.3};
-   const x=u*u*from.x+2*u*e*via.x+e*e*g.x,y=u*u*from.y+2*u*e*via.y+e*e*g.y,z=Math.sin(Math.PI*t)*140;
-   const v=(1-t)**1.5,rx=28*v,ry=-s*62*v**1.3,rz=-s*58*v**1.2;
-   el.style.transform='translate3d('+x.toFixed(1)+'px,'+y.toFixed(1)+'px,'+z.toFixed(1)+'px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg) rotateZ('+rz.toFixed(2)+'deg)';
-   el.style.visibility=t<=0?'hidden':'visible';
-   const bend=100*(1-t)**1.2,inner=bend/HALF,outer=bend*.08/HALF,flat=bend<.25;
-   el.children[0].style.visibility=flat?'hidden':'visible';el.children[1].style.visibility=flat?'visible':'hidden';
-   el.style.setProperty('--r',(s<0?inner:outer).toFixed(3));el.style.setProperty('--l',(s<0?outer:inner).toFixed(3));
-   const normal=Math.cos(ry*Math.PI/180)*Math.cos(rx*Math.PI/180);
-   el.style.setProperty('--sh',(.35*(1-normal*normal)).toFixed(3));
-   const edge=Math.min(.32,bend/320).toFixed(3);el.style.setProperty('--edge-r',s<0?edge:'0');el.style.setProperty('--edge-l',s<0?'0':edge);
-   el.style.setProperty('--fill',(smooth(clamp(t/.55))*(1-smooth(clamp((run-.95)/.4)))).toFixed(3));
-   landed+=smooth(clamp((t-.6)/.4))/n;
+ const brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0});
+ const total=a=>a.reduce((sum,v)=>sum+v,0),chart=root.querySelector('#ac-chart'),readout=root.querySelector('#ac-readout');
+ function render(days){
+  const data=sets[days],income=total(data.revenues),costs=total(data.costs),net=income-costs,max=Math.max(...data.revenues,...data.costs)*1.12;
+  root.querySelector('#ac-revenue').textContent=brl.format(income);root.querySelector('#ac-costs').textContent=brl.format(costs);root.querySelector('#ac-net').textContent=brl.format(net);
+  root.querySelector('#ac-margin').textContent=(net/income*100).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+'% das entradas';
+  root.querySelectorAll('[data-days]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.days===String(days))));
+  chart.replaceChildren();readout.textContent='Selecione uma coluna para ver os valores.';
+  data.labels.forEach((label,i)=>{
+   const button=document.createElement('button');button.type='button';button.className='ac-column';button.setAttribute('aria-pressed','false');
+   button.setAttribute('aria-label',label+': entradas '+brl.format(data.revenues[i])+', saídas '+brl.format(data.costs[i]));
+   const pair=document.createElement('span');pair.className='ac-bar-pair';pair.setAttribute('aria-hidden','true');
+   [data.revenues[i],data.costs[i]].forEach((value,j)=>{const bar=document.createElement('span');bar.className='ac-bar'+(j?' ac-expense':'');bar.style.height=(value/max*100)+'%';pair.append(bar)});
+   const axis=document.createElement('span');axis.className='ac-axis';axis.textContent=label;axis.setAttribute('aria-hidden','true');button.append(pair,axis);
+   const inspect=()=>{chart.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));readout.textContent=label+' · Entradas '+brl.format(data.revenues[i])+' · Saídas '+brl.format(data.costs[i]);};
+   button.addEventListener('click',inspect);button.addEventListener('focus',inspect);button.addEventListener('pointerenter',inspect);chart.append(button);
   });
-  pane.style.setProperty('--form',landed.toFixed(3));
-  const k=1-Math.exp(-dt*6);glow.x+=(glow.tx-glow.x)*k;glow.y+=(glow.ty-glow.y)*k;
-  pane.style.setProperty('--gx',(W/2+glow.x).toFixed(1)+'px');pane.style.setProperty('--gy',(H/2+glow.y).toFixed(1)+'px');
-  if(visible&&(Math.abs(target-P)>1e-4||Math.abs(glow.tx-glow.x)+Math.abs(glow.ty-glow.y)>.5))raf=requestAnimationFrame(frame);else running=false;
  }
- function wake(){if(running||!visible)return;running=true;then=performance.now();raf=requestAnimationFrame(frame)}
- sec.classList.add('deal-enhanced');layout();
- new IntersectionObserver(([e])=>{visible=e.isIntersecting;wake()},{rootMargin:'100px'}).observe(sec);
- addEventListener('scroll',wake,{passive:true});new ResizeObserver(()=>{layout();wake()}).observe(pane);
- pane.addEventListener('pointermove',e=>{const b=pane.getBoundingClientRect();glow.tx=e.clientX-b.left-b.width/2;glow.ty=e.clientY-b.top-b.height/2;wake()});
- pane.addEventListener('pointerleave',()=>{glow.tx=0;glow.ty=0;wake()});
- document.querySelectorAll('a[href="#financeiro"],a[href="#fiscal"],a[href="#rh"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const i=originals.findIndex(c=>c.id===a.hash.slice(1));const max=sec.offsetHeight-H+H*.5;const progress=W<760?[.38,.66,.95][i]:.9;scrollTo({top:scrollY+sec.getBoundingClientRect().top+progress*max-H*.5,behavior:'smooth'})}));
- reduced.addEventListener('change',()=>{if(reduced.matches){cancelAnimationFrame(raf);running=false;sec.classList.remove('deal-enhanced')}else{sec.classList.add('deal-enhanced');layout();wake()}});
+ root.querySelectorAll('[data-days]').forEach(button=>button.addEventListener('click',()=>render(button.dataset.days)));
+ render(30);
 })();
 </script></body></html>
