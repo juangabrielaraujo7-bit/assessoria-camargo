@@ -272,6 +272,32 @@ body{background:#031B42}body>header{background:#FCF9F3;border-color:#D9B77E30;he
 .site-footer{background:#FFFFFF;color:#52647C;border-top:1px solid #D9B77E40}
 .site-footer nav{color:#031B42}
 .site-footer .brand-logo{background:transparent;padding:0;border-radius:0}
+
+/* Warm polished gold, with bright reflections and deeper metal shadows. */
+:root{--metal-gold:linear-gradient(115deg,#89500F 0%,#C88A21 17%,#F1C45E 32%,#FFF1B2 44%,#D89C2B 55%,#F2C65E 70%,#AF6D12 88%,#DCAB43 100%);--metal-gold-text:linear-gradient(110deg,#C98A20 0%,#F5CA63 24%,#FFF0AF 43%,#D99C2B 59%,#F2CA6F 77%,#C88A21 100%)}
+.accent-dark{background-image:var(--metal-gold-text);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 1px 12px #D9A22D12}
+.header-contact{background:var(--metal-gold);border-color:#CA922A;color:#031B42;box-shadow:inset 0 1px 0 #FFF5C8B3,inset 0 -1px 0 #78400D66,0 4px 12px #B37B191C}
+.header-contact:hover{background:var(--metal-gold);filter:brightness(1.07)}
+.services-shell .eyebrow:before,.finance-shell .eyebrow:before,.process-shell .eyebrow:before,.light-shell .eyebrow:before,.brand-showcase-shell .eyebrow:before,.contact-shell .eyebrow:before,.faq-shell .eyebrow:before{background:var(--metal-gold)}
+.services-shell .deal-content svg,.services-shell .deal-content li:before{color:#BA7F18}
+.services-shell .deal-content{border-color:#CF9B3638}
+.services-shell .deal-visible:hover{border-color:#D7A038}
+.finance-shell .accent-light,.light-shell .accent-light,.contact-shell .accent-light{text-decoration-color:#D2A036}
+.finance-shell .text-link,.brand-showcase-shell .text-link{border-bottom-color:#CE962A}
+.finance-shell .finance-benefits li:before{border-color:#C79226;background:linear-gradient(135deg,#F6D27B,#B77A16)}
+.ac-positive strong{background:var(--metal-gold-text);background-clip:text;-webkit-background-clip:text;color:transparent}
+.ac-positive{border-color:#DBAB4C99!important}
+.ac-period button[aria-pressed=true]{background:var(--metal-gold);color:#031B42;box-shadow:inset 0 1px 0 #FFF6C9A6,inset 0 -1px 0 #9A5B1359}
+.ac-period button[aria-pressed=true]:hover{background:var(--metal-gold);filter:brightness(1.07)}
+.ac-bar:not(.ac-expense){background:linear-gradient(90deg,#9B5D10 0%,#D79C2B 19%,#FFE293 43%,#E9B443 64%,#B77913 88%,#DEAC44 100%);box-shadow:inset 0 1px 0 #FFF1BAC9,inset -1px 0 0 #8C520E4D}
+.ac-legend span:first-child i{background:var(--metal-gold)}
+.ac-dash-kicker,.ac-mini-trend,.ac-dash-foot span:last-child{color:#EDBE57}
+.process-shell .step{border-image:linear-gradient(#FFE194,#D39B2C 45%,#8E510E) 1}
+.brand-showcase .stage-signature span{background:var(--metal-gold)}
+.brand-showcase .phone-title em{color:#B57A14}
+.brand-showcase .phone-services>span{color:#EDBE57}
+.faq-shell .faq summary:after{color:#E9B84B}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Alves & Cardoso Assessoria Financeira, início"><img class="brand-logo" src="assets/logo-alves-cardoso.png" alt="Alves & Cardoso — Assessoria Financeira" width="2172" height="724"></a><nav aria-label="Navegação principal"><a href="#servicos">Nossa atuação</a><a class="navtag header-contact" href="#contato">Vamos conversar</a></nav></header>
 <main id="inicio"><div class="hero-shell"><section class="hero hero-new" aria-labelledby="titulo"><div class="intro"><div class="copy"><p class="eyebrow hero-enter">FINANCEIRO · FISCAL · RH</p><h1 id="titulo" class="hero-enter">Sua empresa,<br><em>no controle.</em></h1><p class="description hero-enter">Mais clareza nos números.<br><strong>Mais segurança para o próximo passo.</strong><br>Uma assessoria próxima da sua operação.</p><div class="hero-actions hero-enter"><a href="#contato" class="cta">Vamos conversar</a><a href="#servicos" class="hero-secondary">Conheça nossa atuação</a></div><div class="hero-values hero-enter"><span>Organização</span><span>Acompanhamento</span><span>Clareza</span></div></div>
