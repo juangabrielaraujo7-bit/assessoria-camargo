@@ -326,14 +326,14 @@ body{background:#031B42}body>header{background:#FCF9F3;border-color:#D9B77E30;he
 /* Product photograph with an independently animated screen. */
 .hero-notebook{position:relative;isolation:isolate;width:min(760px,95%);aspect-ratio:3/2;margin:34px auto -7px;transform-origin:50% 85%;transition:transform .65s cubic-bezier(.2,.7,.2,1)}
 .notebook-hardware{display:block;width:100%;height:auto;position:relative;z-index:0}
-.notebook-screen{position:absolute;left:13.61%;top:3.91%;width:72.85%;height:64.06%;background:#F8F5EE;overflow:hidden;border-radius:1px;isolation:isolate}
+.notebook-screen{position:absolute;left:13.61%;top:3.91%;width:72.85%;height:64.06%;background:#061C35;overflow:hidden;border-radius:1px;isolation:isolate}
 .notebook-chart{position:absolute;inset:0;width:100%;height:100%;opacity:.19;transition:opacity .65s}
 .notebook-bars{opacity:.28}
 .notebook-chart-area{opacity:.6}
 .notebook-chart-line{stroke-dasharray:1;stroke-dashoffset:0}
 .notebook-chart-dot{opacity:.65;transition:opacity .4s}
-.notebook-screen-brand{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 48%,#F8F5EEF2 0%,#F8F5EED9 24%,#F8F5EE00 65%)}
-.notebook-screen-brand img{display:block;width:74%;height:auto;filter:none;opacity:1;transition:opacity .5s}
+.notebook-screen-brand{position:absolute;inset:0;display:grid;place-items:center;background:none}
+.notebook-screen-brand img{display:block;width:74%;height:auto;padding:2.5% 3%;background:#FCF9F3;border:1px solid #D9B77E30;border-radius:6px;filter:none;opacity:1;box-shadow:0 8px 30px #00000012;transition:opacity .5s}
 .notebook-reflection{position:absolute;inset:0;pointer-events:none;background:linear-gradient(125deg,#FFFFFF08,transparent 43%,#FFFFFF02);opacity:.65;transition:opacity .6s}
 .hero-centered.notebook-engaged .hero-notebook{transform:translateY(-5px) scale(1.008)}
 .notebook-engaged .notebook-chart{opacity:.4}
@@ -360,10 +360,10 @@ body{background:#031B42}body>header{background:#FCF9F3;border-color:#D9B77E30;he
 }
 
 /* Original logo colors, flat blue actions and a persistent contact shortcut. */
-.notebook-grid{stroke:#173D60;stroke-opacity:.2}
-.notebook-bars{fill:#173D60;opacity:.22}
-.notebook-chart-line{stroke:#9C783E}
-.notebook-chart-dot{fill:#9C783E}
+.notebook-grid{stroke:#B8CDDC;stroke-opacity:.25}
+.notebook-bars{fill:#D9B77E;opacity:.22}
+.notebook-chart-line{stroke:#D9B77E}
+.notebook-chart-dot{fill:#D9B77E}
 .notebook-chart{opacity:.25}
 .notebook-engaged .notebook-chart{opacity:.42}
 body>header .header-contact,
