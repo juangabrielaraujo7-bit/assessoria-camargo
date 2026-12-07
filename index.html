@@ -307,10 +307,65 @@ body{background:#031B42}body>header{background:#FCF9F3;border-color:#D9B77E30;he
  .services-shell .deal-fallback::-webkit-scrollbar-track{background:#FFFFFF12}
  .services-shell .deal-fallback::-webkit-scrollbar-thumb{background:#C88A21;border-radius:5px}
 }
+
+/* Centered opening: original identity, one action and a responsive notebook. */
+.hero-centered-shell{background:#F8F5EE}
+.hero-centered-shell:before{display:none}
+.hero.hero-centered{padding:54px 6% 22px;overflow:hidden;text-align:center}
+.hero-new.hero-centered .intro{display:block;min-height:0}
+.hero-centered .copy{max-width:900px;margin-inline:auto;animation:none}
+.hero-new.hero-centered .eyebrow{justify-content:center;font-size:10px;letter-spacing:2.6px;margin:0 0 23px;color:#52647C}
+.hero-centered .eyebrow:before{display:none}
+.hero-new.hero-centered h1{font-size:clamp(52px,6.3vw,88px);font-weight:400;line-height:1.04;letter-spacing:-4px;max-width:none;animation:none}
+.hero-new.hero-centered h1 em{color:#AD884A;background:none;animation:none}
+.hero-new.hero-centered h1 em:after{display:none}
+.hero-new.hero-centered .copy>p.description{font-size:18px;line-height:1.6;margin:22px auto 27px;max-width:600px;color:#40546A}
+.hero-centered .hero-actions{justify-content:center}
+.hero-new.hero-centered .cta{gap:19px;padding:15px 25px;font-size:14px;font-weight:500;box-shadow:none}
+.hero-centered .cta svg{width:22px;height:22px;color:#D9B77E}
+.hero-notebook{position:relative;isolation:isolate;width:min(660px,90%);margin:46px auto 0;padding-bottom:3px}
+.hero-notebook:after{content:'';position:absolute;z-index:-1;bottom:-4px;left:4%;width:92%;height:18px;background:#031B4230;border-radius:50%;filter:blur(10px)}
+.notebook-lid{position:relative;width:84%;margin:auto;padding:12px 9px 15px;background:linear-gradient(110deg,#11171F,#343C45 50%,#11171F);border:2px solid #AEB0B0;border-bottom:0;border-radius:15px 15px 4px 4px;box-shadow:inset 0 0 0 1px #090E15}
+.notebook-camera{position:absolute;top:4px;left:calc(50% - 2px);width:4px;height:4px;border-radius:50%;background:#080E16;box-shadow:inset 0 0 0 1px #4B535E}
+.notebook-display{aspect-ratio:16/9;background:#FCF9F3;display:grid;place-items:center;overflow:hidden;border:1px solid #030C18}
+.notebook-display img{display:block;width:75%;height:auto;mix-blend-mode:multiply}
+.notebook-deck{position:relative;height:49px;margin-top:-1px;background:linear-gradient(110deg,#ADB0B4,#E9E9E7 18%,#BCC0C4 50%,#E1E2E1 80%,#9D9FA3);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);padding-top:4px}
+.notebook-keys{width:73%;height:21px;margin:auto;transform:perspective(120px) rotateX(25deg);background:repeating-linear-gradient(0deg,transparent 0 5px,#B9BDC1 5px 7px),repeating-linear-gradient(90deg,#30353C 0 13px,#BBC0C5 13px 16px);border:2px solid #9DA3A9;border-radius:3px}
+.notebook-trackpad{width:22%;height:17px;margin:3px auto 0;border:1px solid #8E969E70;border-radius:2px;background:#CCD0D280}
+.notebook-edge{position:relative;height:7px;border-radius:1px 1px 40% 40% / 1px 1px 100% 100%;background:linear-gradient(#D6D9DB,#8F969E);box-shadow:0 2px 2px #031B4220}
+.notebook-edge:before{content:'';position:absolute;top:0;left:43%;width:14%;height:3px;background:#959DA5;border-radius:0 0 5px 5px}
+@media(min-width:1500px){.hero.hero-centered{padding-top:60px;padding-bottom:25px}}
+@media(max-width:720px){
+.hero.hero-centered{padding:43px 6% 23px}
+.hero-new.hero-centered .intro{display:block}
+.hero-new.hero-centered .eyebrow{font-size:8px;letter-spacing:1.8px;margin-bottom:22px}
+.hero-new.hero-centered h1{font-size:clamp(43px,10.7vw,68px);letter-spacing:-2.4px;line-height:1.08}
+.hero-new.hero-centered .copy>p.description{font-size:15px;margin:20px auto 23px}
+.hero-new.hero-centered .cta{font-size:13px;padding:14px 22px}
+.hero-notebook{width:100%;margin-top:39px}
+.notebook-lid{padding:9px 6px 10px;border-radius:10px 10px 3px 3px}
+.notebook-camera{top:3px;width:3px;height:3px}
+.notebook-deck{height:31px;padding-top:2px}
+.notebook-keys{height:13px;background-size:auto;transform:none}
+.notebook-trackpad{height:11px;margin-top:1px}
+.notebook-edge{height:5px}
+}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Alves & Cardoso Assessoria Financeira, início"><img class="brand-logo" src="assets/logo-alves-cardoso.png" alt="Alves & Cardoso — Assessoria Financeira" width="2172" height="724"></a><nav aria-label="Navegação principal"><a href="#servicos">Nossa atuação</a><a class="navtag header-contact" href="#contato">Vamos conversar</a></nav></header>
-<main id="inicio"><div class="hero-shell"><section class="hero hero-new" aria-labelledby="titulo"><div class="intro"><div class="copy"><p class="eyebrow hero-enter">FINANCEIRO · FISCAL · RH</p><h1 id="titulo" class="hero-enter">Sua empresa,<br><em>no controle.</em></h1><p class="description hero-enter">Mais clareza nos números.<br><strong>Mais segurança para o próximo passo.</strong><br>Uma assessoria próxima da sua operação.</p><div class="hero-actions hero-enter"><a href="#contato" class="cta">Vamos conversar</a><a href="#servicos" class="hero-secondary">Conheça nossa atuação</a></div><div class="hero-values hero-enter"><span>Organização</span><span>Acompanhamento</span><span>Clareza</span></div></div>
-</div></section></div>
+<main id="inicio"><div class="hero-shell hero-centered-shell"><section class="hero hero-new hero-centered" aria-labelledby="titulo">
+<div class="intro"><div class="copy">
+<p class="eyebrow">FINANCEIRO · FISCAL · RH</p>
+<h1 id="titulo">Sua empresa,<br><em>no controle.</em></h1>
+<p class="description">Mais clareza para o próximo passo.</p>
+<div class="hero-actions"><a href="#contato" class="cta">Vamos conversar <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</div></div>
+<figure class="hero-notebook" role="img" aria-label="Notebook com a identidade da Alves & Cardoso na tela">
+<div class="notebook-lid"><span class="notebook-camera" aria-hidden="true"></span><div class="notebook-display"><img src="assets/logo-alves-cardoso.png" width="2172" height="724" alt="" decoding="async" fetchpriority="high"></div></div>
+<div class="notebook-deck" aria-hidden="true"><div class="notebook-keys"></div><div class="notebook-trackpad"></div></div>
+<div class="notebook-edge" aria-hidden="true"></div>
+</figure>
+</section></div>
 <div class="services-shell"><div class="services-intro"><div><p class="eyebrow">Nossa atuação</p><h2>Gestão que <span class="accent-dark">conecta</span><br>cada parte da empresa.</h2></div><p>Financeiro, fiscal e pessoas.<br>Um olhar integrado para a sua operação.</p></div>
 <section class="deal-section" id="servicos" aria-label="Serviços da Alves & Cardoso Assessoria Financeira"><div class="deal-pane"><div class="deal-bloom" aria-hidden="true"></div><div class="deal-light" aria-hidden="true"></div><div class="deal-origin" aria-hidden="true"></div><div class="deal-fallback" tabindex="0" role="region" aria-label="Cards dos serviços de assessoria"><article class="deal-content" id="financeiro"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M5 33V21m14 12V7m14 26V15M3 36h34" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão financeira</h3><p>Uma visão organizada do dinheiro que entra, sai e mantém a empresa funcionando.</p><ul><li>Rotinas financeiras</li><li>Informações para análise</li><li>Acompanhamento da operação</li></ul></article><article class="deal-content" id="fiscal"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 4h17l7 7v25H9V4Z M25 4v9h8M15 20h12M15 26h12" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão fiscal</h3><p>Informações e rotinas fiscais organizadas para fazer parte da gestão.</p><ul><li>Organização de documentos</li><li>Rotinas e prazos fiscais</li><li>Acompanhamento das demandas</li></ul></article><article class="deal-content" id="rh"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="16" cy="11" r="6" stroke="currentColor" stroke-width="2"/><path d="M4 36v-6a12 12 0 0 1 24 0v6M29 5a6 6 0 0 1 0 12m7 19v-6a12 12 0 0 0-6-10" stroke="currentColor" stroke-width="2"/></svg><h3>Gestão de RH</h3><p>Atenção aos processos que conectam a empresa às pessoas da equipe.</p><ul><li>Rotinas de recursos humanos</li><li>Organização de informações</li><li>Apoio aos processos da equipe</li></ul></article></div></div></section>
 </div><div class="finance-shell"><section class="section operations" aria-labelledby="operations-title">
